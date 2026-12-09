@@ -88,4 +88,7 @@ other.addCommand('MultiWipe', 'nuke.createNode(\'MultiWipe.nk\')', icon = 'Multi
 other.addCommand('Arri_Grain', 'nuke.createNode(\'Arri_Grain.nk\')', icon = 'Arri_Grain.png')
 other.addCommand('DeepThicknessTextured', 'nuke.createNode(\'DeepThicknessTextured.nk\')', icon = 'DeepThicknessTextured.png')
 other.addCommand('STMapExpand', 'nuke.createNode(\'STMapExpand.nk\')', icon = 'STMapExpand.png')
+other.addCommand('SwitchList', 'nuke.createNode(\'SwitchList.nk\')', icon = 'p.png')
+other.addCommand('ContactSheetUltimate', 'nuke.createNode(\'ContactSheetUltimate.nk\')', icon = 'p.png')
+
 #other.addCommand('MultiWipeICE', lambda: nuke.loadToolset(r"Z:\depts\comp\users\peter.jansen\nuke_tools\PJ_Tools\tools\MultiWipeICE.nk"), icon = 'p.png')
